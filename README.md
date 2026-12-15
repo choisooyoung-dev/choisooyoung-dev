@@ -12,7 +12,7 @@
 <!--    <img src="https://render.gitanimals.org/farms/choisooyoung-dev" /> -->
 </a>
 
-### 📦 Project
+### 🧩 Side Projects
 
 <table>
   <tr>
