@@ -33,6 +33,23 @@
       <a href="https://github.com/choisooyoung-dev/cotudy"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
+  <tr>
+    <td width="45%">
+      <a href="https://choisooyoung-dev.github.io/hello-me/">
+        <img src="https://github.com/choisooyoung-dev/hello-me/raw/main/docs/grass.png" alt="Hello, Me 할 일 잔디" width="100%"/>
+      </a>
+    </td>
+    <td>
+      <h3>👋 Hello, Me</h3>
+      <p>오늘의 기분과 할 일을 가볍게 남기고<br/>한 주를 돌아보는 나만의 기록장</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      </p>
+      <a href="https://choisooyoung-dev.github.io/hello-me/"><img src="https://img.shields.io/badge/▶_써_보기-6B8F71?style=for-the-badge"/></a>
+      <a href="https://github.com/choisooyoung-dev/hello-me"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+    </td>
+  </tr>
 </table>
 
 ### 🛠 Skills
