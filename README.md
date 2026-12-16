@@ -24,6 +24,7 @@
     <td>
       <h3>🚚 cotudy</h3>
       <p>A coding game where you play <b>Kim</b>, a new hire at a cosmetics logistics company,<br/>and learn by solving coworkers' requests with code</p>
+      <br/>
     </td>
     <td width="130" align="center">
         <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/><br/>
@@ -45,6 +46,7 @@
     <td>
       <h3>👋 Hello, Me</h3>
       <p>A personal journal to jot down your daily mood and to-dos<br/>and look back on your week</p>
+      <br/>
     </td>
     <td width="130" align="center">
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/><br/>
