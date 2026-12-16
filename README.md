@@ -14,14 +14,14 @@
 
 ### 🧩 Side Projects
 
-<table width="100%">
+<table>
   <tr>
     <td width="110" align="center">
       <br/>
       <a href="https://choisooyoung-dev.github.io/cotudy/"><img src="assets/cotudy-logo.svg" alt="cotudy logo" width="80"/></a>
       <br/><br/>
     </td>
-    <td>
+    <td width="455">
       <h3>🚚 cotudy</h3>
       <p>Learn to code</p>
       <br/>
@@ -37,13 +37,14 @@
       <a href="https://github.com/choisooyoung-dev/cotudy"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
+  <tr></tr>
   <tr>
     <td width="110" align="center">
       <br/>
       <a href="https://choisooyoung-dev.github.io/hello-me/"><img src="https://raw.githubusercontent.com/choisooyoung-dev/hello-me/main/icons/icon.svg" alt="Hello, Me logo" width="80"/></a>
       <br/><br/>
     </td>
-    <td>
+    <td width="455">
       <h3>👋 Hello, Me</h3>
       <p>Log my mood, plan my day</p>
       <br/>
