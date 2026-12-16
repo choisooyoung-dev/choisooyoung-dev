@@ -14,7 +14,7 @@
 
 ### 🧩 Side Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="110" align="center">
       <br/>
