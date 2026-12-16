@@ -16,9 +16,9 @@
 
 <table>
   <tr>
-    <td width="45%">
+    <td width="110" align="center">
       <a href="https://choisooyoung-dev.github.io/cotudy/">
-        <img src="https://github.com/choisooyoung-dev/cotudy/raw/main/docs/mockups/center3d.png" alt="cotudy 물류센터 화면" width="100%"/>
+        <img src="https://raw.githubusercontent.com/choisooyoung-dev/cotudy/main/public/favicon.svg" alt="cotudy 로고" width="80"/>
       </a>
     </td>
     <td>
@@ -34,9 +34,9 @@
     </td>
   </tr>
   <tr>
-    <td width="45%">
+    <td width="110" align="center">
       <a href="https://choisooyoung-dev.github.io/hello-me/">
-        <img src="https://github.com/choisooyoung-dev/hello-me/raw/main/docs/pc-main.png" alt="Hello, Me 화면" width="100%"/>
+        <img src="https://raw.githubusercontent.com/choisooyoung-dev/hello-me/main/icons/icon.svg" alt="Hello, Me 로고" width="80"/>
       </a>
     </td>
     <td>
