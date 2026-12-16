@@ -18,7 +18,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://choisooyoung-dev.github.io/cotudy/">
-        <img src="https://raw.githubusercontent.com/choisooyoung-dev/cotudy/main/public/favicon.svg" alt="cotudy logo" width="80"/>
+        <img src="assets/cotudy-logo.svg" alt="cotudy logo" width="80"/>
       </a>
       <h3>🚚 cotudy</h3>
       <p>A coding game where you play <b>Kim</b>, a new hire at a cosmetics logistics company,<br/>and learn by solving coworkers' requests with code</p>
