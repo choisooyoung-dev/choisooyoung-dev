@@ -18,10 +18,10 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://choisooyoung-dev.github.io/cotudy/">
-        <img src="https://raw.githubusercontent.com/choisooyoung-dev/cotudy/main/public/favicon.svg" alt="cotudy 로고" width="80"/>
+        <img src="https://raw.githubusercontent.com/choisooyoung-dev/cotudy/main/public/favicon.svg" alt="cotudy logo" width="80"/>
       </a>
       <h3>🚚 cotudy</h3>
-      <p>화장품 물류회사 신입 <b>김사원</b>이 되어<br/>동료들의 부탁을 코드로 풀며 배우는 코딩 학습 게임</p>
+      <p>A coding game where you play <b>Kim</b>, a new hire at a cosmetics logistics company,<br/>and learn by solving coworkers' requests with code</p>
       <p>
         <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
@@ -32,10 +32,10 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://choisooyoung-dev.github.io/hello-me/">
-        <img src="https://raw.githubusercontent.com/choisooyoung-dev/hello-me/main/icons/icon.svg" alt="Hello, Me 로고" width="80"/>
+        <img src="https://raw.githubusercontent.com/choisooyoung-dev/hello-me/main/icons/icon.svg" alt="Hello, Me logo" width="80"/>
       </a>
       <h3>👋 Hello, Me</h3>
-      <p>오늘의 기분과 할 일을 가볍게 남기고<br/>한 주를 돌아보는 나만의 기록장</p>
+      <p>A personal journal to jot down your daily mood and to-dos<br/>and look back on your week</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
