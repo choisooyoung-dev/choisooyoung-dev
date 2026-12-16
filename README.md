@@ -23,7 +23,7 @@
     </td>
     <td>
       <h3>🚚 cotudy</h3>
-      <p>Learn to code, one request at a time</p>
+      <p>Learn to code</p>
       <br/>
     </td>
     <td width="130" align="center">
@@ -45,7 +45,7 @@
     </td>
     <td>
       <h3>👋 Hello, Me</h3>
-      <p>Log my feelings, organize my day</p>
+      <p>Log my mood, plan my day</p>
       <br/>
     </td>
     <td width="130" align="center">
