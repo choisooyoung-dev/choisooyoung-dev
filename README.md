@@ -36,7 +36,7 @@
   <tr>
     <td width="45%">
       <a href="https://choisooyoung-dev.github.io/hello-me/">
-        <img src="https://github.com/choisooyoung-dev/hello-me/raw/main/docs/grass.png" alt="Hello, Me 할 일 잔디" width="100%"/>
+        <img src="https://github.com/choisooyoung-dev/hello-me/raw/main/docs/pc-main.png" alt="Hello, Me 화면" width="100%"/>
       </a>
     </td>
     <td>
