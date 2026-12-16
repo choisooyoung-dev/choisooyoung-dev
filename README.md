@@ -27,7 +27,7 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       </p>
-      <a href="https://choisooyoung-dev.github.io/cotudy/"><img src="https://img.shields.io/badge/▶_지금_해_보기-FF6B35?style=for-the-badge"/></a>
+      <a href="https://choisooyoung-dev.github.io/cotudy/"><img src="https://img.shields.io/badge/▶_Live_Demo-FF6B35?style=for-the-badge"/></a>
       <a href="https://github.com/choisooyoung-dev/cotudy"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" align="center" valign="top">
@@ -40,7 +40,7 @@
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
       </p>
-      <a href="https://choisooyoung-dev.github.io/hello-me/"><img src="https://img.shields.io/badge/▶_써_보기-6B8F71?style=for-the-badge"/></a>
+      <a href="https://choisooyoung-dev.github.io/hello-me/"><img src="https://img.shields.io/badge/▶_Live_Demo-6B8F71?style=for-the-badge"/></a>
       <a href="https://github.com/choisooyoung-dev/hello-me"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
