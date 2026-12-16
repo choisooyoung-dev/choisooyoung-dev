@@ -16,12 +16,10 @@
 
 <table>
   <tr>
-    <td width="110" align="center">
+    <td width="50%" align="center" valign="top">
       <a href="https://choisooyoung-dev.github.io/cotudy/">
         <img src="https://raw.githubusercontent.com/choisooyoung-dev/cotudy/main/public/favicon.svg" alt="cotudy 로고" width="80"/>
       </a>
-    </td>
-    <td>
       <h3>🚚 cotudy</h3>
       <p>화장품 물류회사 신입 <b>김사원</b>이 되어<br/>동료들의 부탁을 코드로 풀며 배우는 코딩 학습 게임</p>
       <p>
@@ -32,14 +30,10 @@
       <a href="https://choisooyoung-dev.github.io/cotudy/"><img src="https://img.shields.io/badge/▶_지금_해_보기-FF6B35?style=for-the-badge"/></a>
       <a href="https://github.com/choisooyoung-dev/cotudy"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
-  </tr>
-  <tr>
-    <td width="110" align="center">
+    <td width="50%" align="center" valign="top">
       <a href="https://choisooyoung-dev.github.io/hello-me/">
         <img src="https://raw.githubusercontent.com/choisooyoung-dev/hello-me/main/icons/icon.svg" alt="Hello, Me 로고" width="80"/>
       </a>
-    </td>
-    <td>
       <h3>👋 Hello, Me</h3>
       <p>오늘의 기분과 할 일을 가볍게 남기고<br/>한 주를 돌아보는 나만의 기록장</p>
       <p>
