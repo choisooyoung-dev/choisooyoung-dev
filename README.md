@@ -23,7 +23,7 @@
     </td>
     <td>
       <h3>🚚 cotudy</h3>
-      <p>A coding game where you play <b>Kim</b>, a new hire at a cosmetics logistics company,<br/>and learn by solving coworkers' requests with code</p>
+      <p>Learn to code, one request at a time</p>
       <br/>
     </td>
     <td width="130" align="center">
@@ -45,7 +45,7 @@
     </td>
     <td>
       <h3>👋 Hello, Me</h3>
-      <p>A personal journal to jot down your daily mood and to-dos<br/>and look back on your week</p>
+      <p>Log my feelings, organize my day</p>
       <br/>
     </td>
     <td width="130" align="center">
